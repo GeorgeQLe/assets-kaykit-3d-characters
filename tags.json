@@ -1,0 +1,44 @@
+{
+  "repoTags": [
+    "3d",
+    "characters",
+    "animations",
+    "kaykit",
+    "game-assets"
+  ],
+  "sourceTags": {
+    "adventurers-2.0": [
+      "adventurer",
+      "fantasy",
+      "character",
+      "animation"
+    ],
+    "character-animations-1.1": [
+      "rig",
+      "animation",
+      "character"
+    ],
+    "mystery-monthly-series-4": [
+      "character",
+      "monthly",
+      "fantasy"
+    ],
+    "mystery-monthly-series-5": [
+      "character",
+      "monthly",
+      "fantasy"
+    ],
+    "mystery-monthly-series-6": [
+      "character",
+      "monthly",
+      "fantasy"
+    ],
+    "skeletons-1.1": [
+      "skeleton",
+      "undead",
+      "character",
+      "animation"
+    ]
+  },
+  "assetTags": []
+}
